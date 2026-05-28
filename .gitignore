@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+!mvnw
+!mvnw.cmd
+.idea/
+*.iml
+.DS_Store
+
